@@ -9,7 +9,8 @@ function doPost(e) {
   var p = (e && e.parameter) || {};
   var email = String(p.email || '').trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply({ ok: false, error: 'bad email' });
-  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET);
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName(SHEET) || ss.getSheets()[0];
   sh.appendRow([new Date(), email, String(p.interest || ''), String(p.page || ''), String(p.referrer || '')]);
   return reply({ ok: true });
 }
