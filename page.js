@@ -48,8 +48,13 @@ document.querySelectorAll('form[data-endpoint]').forEach((form) => {
     input.toggleAttribute('aria-invalid', !ok);
     if (!ok) { input.setAttribute('aria-describedby', help.id); help.textContent = 'That address looks incomplete. Write it as name@example.com.'; input.focus(); return; }
     if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: the waitlist is not connected yet.'; return; }
-    fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
-      .then((r) => { help.textContent = r.ok ? 'Thanks. You are on the list as ' + input.value.trim() + '.' : 'That did not go through. Try again in a minute.'; })
+    const data = new FormData(form);
+    data.append('page', location.pathname + location.hash);
+    data.append('referrer', document.referrer || '');
+    help.textContent = 'Sending…';
+    fetch(form.dataset.endpoint, { method: 'POST', body: data })
+      .then((r) => r.json())
+      .then((j) => { help.textContent = j && j.ok ? 'Thanks. You are on the list as ' + input.value.trim() + '.' : 'That did not go through. Try again in a minute.'; if (j && j.ok) form.reset(); })
       .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
   });
 });
