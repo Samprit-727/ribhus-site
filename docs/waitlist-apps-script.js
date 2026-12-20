@@ -15,7 +15,11 @@ function doPost(e) {
   return reply({ ok: true });
 }
 
-function doGet() { return reply({ ok: true, service: 'ribhus waitlist' }); }
+function doGet() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName(SHEET) || ss.getSheets()[0];
+  return reply({ ok: true, service: 'ribhus waitlist', spreadsheet: ss.getName(), id: ss.getId(), tab: sh.getName(), rows: sh.getLastRow() - 1 });
+}
 
 function reply(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
