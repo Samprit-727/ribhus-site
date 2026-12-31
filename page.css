@@ -416,3 +416,63 @@ body { position: relative; isolation: isolate; }
   .mnode__arrow::after { content: ""; position: absolute; left: 0; bottom: 1px; width: 7px; height: 7px; border-right: 1.2px solid var(--color-ink); border-bottom: 1.2px solid var(--color-ink); transform: translateX(-50%) rotate(45deg); }
   .map__nodes::after { content: "A failed check goes back to the spec with its reason, never out as a result"; grid-column: 1 / -1; padding: var(--space-sm) var(--space-md); border-left: 1.2px dashed var(--color-ink); font-size: var(--text-sm); color: var(--color-ink-2); }
 }
+
+/* Who we are: one full-width card per person, photo and text alternating sides (layout Samprit asked for, from foliumsensing.in) */
+.team { padding-block: var(--section-gap-s) var(--section-gap); }
+.team-row { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-lg); }
+.member { padding: var(--space-xl); display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: var(--space-xl); align-items: center; }
+.member--flip { grid-template-columns: minmax(0, 1fr) 14rem; }
+.member--flip .member__fig { order: 2; }
+.member__fig { margin: 0; display: grid; justify-items: center; gap: var(--space-sm); }
+.member__fig img { display: block; width: 10rem; height: 10rem; border-radius: 50%; object-fit: cover; border: var(--rule-heavy) solid var(--color-ink); box-shadow: 0 0 0 4px var(--color-paper-2); }
+.member__role { font-family: var(--font-outlier); font-size: var(--text-sm); color: var(--color-ink-2); text-align: center; }
+.member__text { display: grid; gap: var(--space-sm); }
+.member h3 { font-size: var(--text-2xl); margin: 0; }
+.member__bio { margin: 0; color: var(--color-ink-2); }
+.member__link:hover, .member__link:focus-visible { background: var(--color-ink); color: var(--color-paper); }
+.member__link { display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 4px; background: #0a66c2; color: #fff; text-decoration: none; }
+.member__link svg { display: block; }
+@media (max-width: 48rem) { .member, .member--flip { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); padding: var(--space-lg); } .member--flip .member__fig { order: 0; } .member h3 { text-align: center; font-size: var(--text-xl); } }
+
+/* Why Ribhus */
+.why { padding-block: var(--section-gap-s) var(--section-gap); }
+.why__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); align-items: start; }
+.why__grid .head p { color: var(--color-ink-2); max-width: 32ch; }
+.why-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); counter-reset: why; }
+.why__item { padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; counter-increment: why; }
+.why__item h3 { font-size: var(--text-xl); display: flex; gap: var(--space-sm); align-items: baseline; margin: 0; }
+.why__item h3::before { content: counter(why, decimal-leading-zero); font-family: var(--font-outlier); font-weight: 500; font-size: var(--text-sm); color: var(--color-ink-2); }
+.why__item p { margin: 0; color: var(--color-ink-2); font-size: var(--text-sm); }
+
+/* Ribhus vs Ribhus Cloud */
+.compare-wrap { padding: var(--space-xs) var(--space-lg) var(--space-sm); }
+.compare { width: 100%; border-collapse: collapse; }
+.compare th, .compare td { padding: var(--space-md) var(--space-lg); text-align: left; vertical-align: top; border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.compare thead th { font-size: var(--text-xl); font-weight: 500; border-bottom: var(--rule-heavy) solid var(--color-rule); }
+.compare tbody th { font-family: var(--font-outlier); font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); width: 11rem; white-space: nowrap; }
+.compare tbody td { color: var(--color-ink); width: 40%; }
+.compare tbody tr:last-child th, .compare tbody tr:last-child td { border-bottom: 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Industries */
+.industries { padding-block: var(--section-gap-s) var(--section-gap); }
+.industries .lead { max-width: 60ch; }
+.ind-row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
+.ind { padding: var(--space-lg); display: grid; gap: var(--space-xs); align-content: start; }
+.ind h3 { font-size: var(--text-lg); margin: 0; }
+.ind p { margin: 0; font-size: var(--text-sm); color: var(--color-ink-2); }
+
+@media (max-width: 60rem) {
+  .why__grid { grid-template-columns: minmax(0, 1fr); }
+  .ind-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 48rem) {
+  .why-list, .ind-row { grid-template-columns: minmax(0, 1fr); }
+  .compare thead { display: none; }
+  .compare, .compare tbody, .compare tr, .compare th, .compare td, .compare tbody th, .compare tbody td { display: block; width: auto; }
+  .compare tr { padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+  .compare th, .compare td { padding: var(--space-xs) 0; border: 0; }
+  .compare tbody td::before { display: block; font-family: var(--font-outlier); font-size: var(--text-xs); color: var(--color-ink-2); }
+  .compare tbody td:nth-child(2)::before { content: "Ribhus"; }
+  .compare tbody td:nth-child(3)::before { content: "Ribhus Cloud"; }
+}

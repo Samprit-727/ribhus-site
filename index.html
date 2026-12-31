@@ -33,7 +33,9 @@
         <li><a href="#how">How it works</a></li>
         <li><a href="#results">Results</a></li>
         <li><a href="#paths">Ribhus and Ribhus Cloud</a></li>
+        <li><a href="#industries">Industries</a></li>
         <li><a href="#questions">Questions</a></li>
+        <li><a href="#team">Who we are</a></li>
       </ul>
       <div class="bar__end">
         <button class="mode" type="button" data-mode-toggle aria-pressed="false">Light sheet</button>
@@ -47,7 +49,9 @@
         <li><a href="#how">How it works</a></li>
         <li><a href="#results">Results</a></li>
         <li><a href="#paths">Ribhus and Ribhus Cloud</a></li>
+        <li><a href="#industries">Industries</a></li>
         <li><a href="#questions">Questions</a></li>
+        <li><a href="#team">Who we are</a></li>
       </ul>
       <button class="mode mode--sheet" type="button" data-mode-toggle aria-pressed="false">Light sheet</button>
     </div>
@@ -241,7 +245,7 @@
               <li class="mnode glass" data-glass style="--x:216;--y:200;--w:160"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Spec</span><span class="mnode__l">Every assumption with its source</span></li>
               <li class="mnode glass" data-glass style="--x:422;--y:200;--w:160"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Model</span><span class="mnode__l">Checked against the spec</span></li>
               <li class="mnode glass mnode--path" data-glass style="--x:636;--y:100;--w:200"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Ribhus</span><span class="mnode__l">Your licensed CAD and FEA tools, on your PC</span></li>
-              <li class="mnode glass mnode--path" data-glass style="--x:636;--y:300;--w:200"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Ribhus Cloud</span><span class="mnode__l">Runs in our cloud, nothing to install</span></li>
+              <li class="mnode glass mnode--path" data-glass style="--x:636;--y:300;--w:200"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Ribhus Cloud</span><span class="mnode__l">Solves in our cloud, no licences to buy</span></li>
               <li class="mnode glass mnode--check" data-glass style="--x:894;--y:200;--w:160"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Checks</span><span class="mnode__l">Force balance and known solutions</span></li>
               <li class="mnode glass" data-glass style="--x:1068;--y:200;--w:166"><span class="mnode__arrow" aria-hidden="true"></span><span class="mnode__t">Report</span><span class="mnode__l">Number, reference and difference</span></li>
             </ol>
@@ -272,31 +276,60 @@
     </div>
   </section>
 
-  <section class="paths" id="paths" aria-labelledby="paths-head">
-        <div class="container">
-      <div class="head">
-        <h2 id="paths-head">Two ways to run it</h2>
-        <p class="lead">Same checks. You choose where it solves.</p>
+  <section class="why" id="why" aria-labelledby="why-head">
+    <div class="container why__grid">
+      <div class="head head--side">
+        <h2 id="why-head">Why Ribhus</h2>
+        <p>What is different from a chat window that writes CAD scripts.</p>
       </div>
-      <div class="elev">
-        <div class="elev__col glass" data-glass>
-          <h3>Ribhus</h3>
-          <dl>
-            <div><dt>Runs</dt><dd>On your PC, beside the software you already use</dd></div>
-            <div><dt>Solves with</dt><dd>Your licensed CAD and FEA tools</dd></div>
-          </dl>
-        </div>
-        <div class="elev__col glass" data-glass>
-          <h3>Ribhus Cloud</h3>
-          <dl>
-            <div><dt>Runs</dt><dd>In our cloud, nothing to install</dd></div>
-            <div><dt>Solves with</dt><dd>Our cloud, no licences needed</dd></div>
-          </dl>
-        </div>
+      <ol class="why-list">
+        <li class="why__item glass" data-glass data-tilt="0.5"><h3>Every number is checked</h3><p>Each result is compared with a hand calculation, closed-form theory or published data before you see it. A failed check is reported, with its reason, not hidden.</p></li>
+        <li class="why__item glass" data-glass data-tilt="0.5"><h3>The whole job, not one step</h3><p>Plan, literature, CAD, simulation, verification and report, in one run. You approve the spec before anything is built.</p></li>
+        <li class="why__item glass" data-glass data-tilt="0.5"><h3>Your tools or ours</h3><p>Ribhus works beside the licensed software you already have. Ribhus Cloud runs the same checks in our cloud, with no engineering licences to buy.</p></li>
+        <li class="why__item glass" data-glass data-tilt="0.5"><h3>Built by the people who needed it</h3><p>Started at IIT Kharagpur by engineering students whose research kept waiting on software setup. We use it for our own work first.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="paths" id="paths" aria-labelledby="paths-head">
+    <div class="container">
+      <div class="head">
+        <h2 id="paths-head">Ribhus and Ribhus Cloud</h2>
+        <p class="lead">Same engine, same checks. You choose where it solves.</p>
+      </div>
+      <div class="compare-wrap glass" data-glass data-tilt="0.4">
+        <table class="compare">
+          <thead><tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col">Ribhus</th><th scope="col">Ribhus Cloud</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Where it runs</th><td>Everything on your own computer</td><td>The app on your computer, the solving in our cloud</td></tr>
+            <tr><th scope="row">Solves with</th><td>Your licensed tools: SolidWorks, Abaqus, ANSYS, TexGen and Origin</td><td>Our cloud engines, no licences needed</td></tr>
+            <tr><th scope="row">To install</th><td>The Ribhus app, beside your software</td><td>The Ribhus Cloud app, nothing else</td></tr>
+            <tr><th scope="row">Your files stay</th><td>On your computer</td><td>In your Ribhus Cloud workspace</td></tr>
+            <tr><th scope="row">Checks</th><td>Spec, hand calculation, theory, published data</td><td>The same checks</td></tr>
+            <tr><th scope="row">Made for</th><td>Design offices, CAE teams and labs that already hold licences</td><td>Students, researchers, startups and small manufacturers</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
-
+  <section class="industries" id="industries" aria-labelledby="industries-head">
+    <div class="container">
+      <div class="head">
+        <h2 id="industries-head">Industries we work from</h2>
+        <p class="lead">Before writing code we collected the engineering problems that Indian companies in nine industries publish about their own products. Ribhus is built and tested against that library.</p>
+      </div>
+      <ul class="ind-row">
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Aerospace and drones</h3><p>Drone makers, satellites, launch vehicles, propulsion and tier suppliers</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Automotive and EV</h3><p>Castings, brakes, suspension, thermal systems, battery packs and chargers</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Defence</h3><p>Armoured vehicles, artillery, body armour, rugged electronics and optics</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Electronics and electrical</h3><p>Appliances, fans, EV chargers, switchgear and electronics manufacturing</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Energy and power</h3><p>Turbines, boilers, pumps, valves, electrolysers and fuel cells</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Industrial machinery</h3><p>Tractors, compressors, machine tools, cranes, pumps and factory robots</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Marine and shipbuilding</h3><p>Naval and commercial shipyards, marine engines and propulsion</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Medical devices</h3><p>Stents, heart valves, orthopaedics, imaging, ventilators and monitors</p></li>
+        <li class="ind glass" data-glass data-tilt="0.5"><h3>Railways and metro</h3><p>Rolling stock, bogies, brakes, couplers, traction and coach systems</p></li>
+      </ul>
+    </div>
+  </section>
   <section class="faq" id="questions" aria-labelledby="faq-head">
         <div class="container faq__grid">
       <h2 id="faq-head">Before you sign up</h2>
@@ -305,6 +338,64 @@
         <div class="row"><h3>Which analyses?</h3><p>Stress, vibration, buckling, heat transfer and flow.</p></div>
         <div class="row"><h3>When does it open?</h3><p>To the waitlist first. The date is <span class="fill" data-fill="launch date">to be announced</span>.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section class="team" id="team" aria-labelledby="team-head">
+        <div class="container">
+      <div class="head">
+        <h2 id="team-head">Who we are</h2>
+        <p class="lead">Ribhus started at IIT Kharagpur, in a summer internship where modelling one composite unit cell meant weeks of learning software before any research began. We are building the engine we wished we had.</p>
+      </div>
+      <ul class="team-row">
+        <li class="member glass" data-glass data-tilt="0.5">
+          <figure class="member__fig">
+            <img src="team/samprit.jpg" width="800" height="800" alt="Samprit Halder" loading="lazy">
+            <figcaption class="member__role">Founder</figcaption>
+            <a class="member__link" href="https://www.linkedin.com/in/samprit-halder" target="_blank" rel="noopener" aria-label="Samprit Halder on LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </figure>
+          <div class="member__text">
+            <h3>Samprit Halder</h3>
+            <p class="member__bio">Samprit Halder is the founder of Ribhus AI. He is a dual-degree student in Mechanical Engineering at IIT Kharagpur, graduating in 2027, and works on composite materials, damage mechanics and finite-element simulation under Dr. Nilanjan Das Chakladar.</p>
+            <p class="member__bio">Ribhus grew out of that research, where setting up models took as long as the engineering itself. He built the first version of the engine and validated it on real design and simulation cases before the company was formed. At Ribhus he leads the product and the engineering core.</p>
+          </div>
+        </li>
+        <li class="member glass member--flip" data-glass data-tilt="0.5">
+          <figure class="member__fig">
+            <img src="team/jagadish.jpg" width="800" height="800" alt="Jagadish Hazra" loading="lazy">
+            <figcaption class="member__role">Co-founder</figcaption>
+            <a class="member__link" href="https://www.linkedin.com/in/jagadish-hazra-8a897a27b" target="_blank" rel="noopener" aria-label="Jagadish Hazra on LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </figure>
+          <div class="member__text">
+            <h3>Jagadish Hazra</h3>
+            <p class="member__bio">Jagadish Hazra is a co-founder of Ribhus AI. He is a dual-degree student in Mechanical Engineering at IIT Kharagpur, graduating in 2027. His research with Prof. Poonam Sundriyal is on 3D-printed piezoelectric structures and sensor-driven machine learning.</p>
+            <p class="member__bio">At Ribhus he builds the design store, the database of designs, results and parts that the engine learns from, and the cloud side of Ribhus Cloud.</p>
+          </div>
+        </li>
+        <li class="member glass" data-glass data-tilt="0.5">
+          <figure class="member__fig">
+            <img src="team/soubhaggya.jpg" width="800" height="800" alt="Soubhaggya Biswas" loading="lazy">
+            <figcaption class="member__role">Co-founder</figcaption>
+            <a class="member__link" href="https://www.linkedin.com/in/soubhaggya-biswas-938887288" target="_blank" rel="noopener" aria-label="Soubhaggya Biswas on LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </figure>
+          <div class="member__text">
+            <h3>Soubhaggya Biswas</h3>
+            <p class="member__bio">Soubhaggya Biswas is a co-founder of Ribhus AI. He is a B.Tech student in Agricultural and Food Engineering at IIT Kharagpur, graduating in 2027. His B.Tech project with Dr. Amey Pathak uses satellite radar data to estimate soil moisture for automated drip irrigation, and he has built data pipelines, dashboards and sentiment models for agricultural and financial data.</p><p class="member__bio">At Ribhus he leads the business side: pricing, the institute and industry pilots, and the plans and applications that take the company forward.</p>
+          </div>
+        </li>
+        <li class="member glass member--flip" data-glass data-tilt="0.5">
+          <figure class="member__fig">
+            <img src="team/mentor.jpg" width="800" height="800" alt="Dr. Nilanjan Das Chakladar" loading="lazy">
+            <figcaption class="member__role">Mentor</figcaption>
+            <a class="member__link" href="https://www.linkedin.com/in/ndaschakladar/" target="_blank" rel="noopener" aria-label="Dr. Nilanjan Das Chakladar on LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </figure>
+          <div class="member__text">
+            <h3>Dr. Nilanjan Das Chakladar</h3>
+            <p class="member__bio">Dr. Nilanjan Das Chakladar is an Associate Professor in the Department of Mechanical Engineering at IIT Kharagpur and Chairperson of its Centre of Excellence in Advanced Manufacturing Technology. He holds a PhD from the University of Manchester, and his research covers additive manufacturing, polymer processing and lightweight composites, flexible and wearable electronics, and micromachining.</p>
+            <p class="member__bio">He supervised the research in which the idea of Ribhus took shape, and after live tests of the engine offered his mentorship towards incorporation. He is the official mentor of Ribhus AI and guides the company as a whole, from the engineering to how it is run.</p>
+          </div>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -360,7 +451,9 @@
         <li><a href="#how">How it works</a></li>
         <li><a href="#results">Results</a></li>
         <li><a href="#paths">Ribhus and Ribhus Cloud</a></li>
+        <li><a href="#industries">Industries</a></li>
         <li><a href="#questions">Questions</a></li>
+        <li><a href="#team">Who we are</a></li>
       </ul>
       <p>© 2026 Ribhus AI. Kharagpur, West Bengal, India.</p>
     </div>
